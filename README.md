@@ -1,4 +1,4 @@
-# Marmara Seferi
+# Feribot Simülatör
 
 DYN GAMES - Yenikapı - Yalova arabalı feribot simülatörü (Windows 10/11, 64 bit).
 
